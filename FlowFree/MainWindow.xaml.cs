@@ -127,9 +127,8 @@ public partial class MainWindow : Window
         // Store reference to game area border
         gameAreaBorder = (Border)((Grid)Content).Children[1];
 
-        InitializeMouseTracker();
-        InitializeGame();
-        UpdateStatus();
+        // Skip directly to password game
+        Loaded += (s, e) => TransitionToPasswordGame();
         KeyDown += (s, e) =>
         {
             if (e.Key == Key.F11)

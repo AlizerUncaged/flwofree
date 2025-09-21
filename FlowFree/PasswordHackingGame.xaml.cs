@@ -11,13 +11,13 @@ public partial class PasswordHackingGame : UserControl
 {
     private readonly string[] passwords =
     {
-        "quantum505",
-        "matrix32",
-        "darknode",
-        "void4",
-        "sys_purge",
-        "reconnect1",
-        "execute"
+        "k3rnel_0v3rdriv3!",
+        "shad0w_encrypt!0n",
+        "qu4ntum_backtr4c3",
+        "c0rrupt3d_pr0t0c0l$",
+        "1nf1nite_loopc0re",
+        "d4rknet_0v3rfl0w",
+        "crypt0graph1c_v0!d"
     };
 
     private int currentPasswordIndex = 0;
