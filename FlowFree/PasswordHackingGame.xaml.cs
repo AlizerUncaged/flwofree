@@ -11,13 +11,13 @@ public partial class PasswordHackingGame : UserControl
 {
     private readonly string[] passwords =
     {
-        "k3rnel_0v3rdriv3!",
-        "shad0w_encrypt!0n",
-        "qu4ntum_backtr4c3",
-        "c0rrupt3d_pr0t0c0l$",
-        "1nf1nite_loopc0re",
-        "d4rknet_0v3rfl0w",
-        "crypt0graph1c_v0!d"
+        "r00tE_0verdr1v3#lambda",
+        "k3rnel.Panic/inf2025",
+        "$hadow-Encrypt!0n:0x7F",
+        "qu@ntum_backtrac3~pi",
+        "c0rrupted::PROTOCOL%^",
+        "1nf1nite.loop.core<>X",
+        "adarknet_0verfl0w!9"
     };
 
     private int currentPasswordIndex = 0;
